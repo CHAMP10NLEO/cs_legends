@@ -14,9 +14,15 @@ fallback secret is used when ``CS_LEGENDS_JWT_SECRET`` is unset.
 
 from __future__ import annotations
 
+import os
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+# 自检固定跑在 http://testserver 上，而 prod 配置会让 Cookie 带 Secure，
+# 客户端（httpx）不会把 Secure Cookie 回传，所有写请求都会卡在 CSRF 校验上。
+# 这里在加载 .env 之前把开关按住（setdefault 不会覆盖用户显式设置的环境变量）。
+os.environ.setdefault("CS_LEGENDS_COOKIE_SECURE", "0")
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
@@ -200,6 +206,13 @@ def main() -> int:
     check("缺少 CSRF 字段的表单被拒（403）", csrf_missing.status_code == 403, str(csrf_missing.status_code))
 
     # ---- throttling ---------------------------------------------------------
+    # 限流按 identifier OR ip 统计，前面几个用例留下的同 IP 失败记录会提前触发 429；
+    # 先清掉本脚本在 TestClient 源 IP 上的记录，让「前 5 次 401、第 6 次 429」可复现。
+    with Session(get_engine()) as db:
+        for row in db.scalars(select(LoginAttempt).where(LoginAttempt.ip == "testclient")).all():
+            db.delete(row)
+        db.commit()
+
     throttle_client = TestClient(app, follow_redirects=False)
     throttle_email = "qa-throttle@example.com"
     codes = []
@@ -217,7 +230,7 @@ def main() -> int:
         )
     check(
         "同一账号 5 次失败后触发 429",
-        429 in codes and codes.index(429) >= 5,
+        codes[:5] == [401] * 5 and all(code == 429 for code in codes[5:]),
         f"statuses={codes}",
     )
 
