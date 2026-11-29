@@ -13,6 +13,7 @@ from __future__ import annotations
 import os
 import sys
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]  # 项目根目录
 
@@ -29,6 +30,15 @@ JWT_ALGORITHM = "HS256"  # JWT 签名算法
 
 _DEV_SECRET = "dev-only-insecure-jwt-secret-change-me-0123456789"  # 仅开发环境使用
 _dev_secret_warned = False  # 记录开发密钥警告是否已打印
+
+# 明显是"模板里没改"的值：生产环境直接拒绝启动
+_PLACEHOLDER_SECRETS = {
+    _DEV_SECRET,
+    "change-me-generate-with-secrets-token-urlsafe-48",
+    "your-secret-here",
+    "replace-with-48-bytes",
+}
+_PLACEHOLDER_MARKERS = ("change-me", "change_me", "replace", "your-secret", "xxx")
 
 _ENV_FILES = (PROJECT_ROOT / ".env", Path.cwd() / ".env")  # 候选文件路径
 _env_loaded = False  # 记录是否已加载环境变量
@@ -83,16 +93,46 @@ def environment() -> str:
     return os.environ.get(ENVIRONMENT_ENV, "").strip().lower() or "dev"  # 返回运行环境，如果不存在则返回 "dev"
 
 
+def is_production() -> bool:
+    """``True`` when ``CS_LEGENDS_ENV=prod``."""
+    return environment() == "prod"
+
+
+def _is_placeholder(value: str) -> bool:
+    """判断一个值是否仍是模板里的占位符（大小写不敏感）。"""
+    lowered = value.strip().lower()
+    if lowered in _PLACEHOLDER_SECRETS:
+        return True
+    return any(marker in lowered for marker in _PLACEHOLDER_MARKERS)
+
+
+def db_user() -> str | None:
+    """连接串里的用户名，用于检查是否误用 root；解析失败返回 ``None``。"""
+    url = db_url()
+    if not url:
+        return None
+    try:
+        return unquote(urlsplit(url).username or "") or None
+    except ValueError:
+        return None
+
+
 def jwt_secret() -> str:
     """HS256 signing key: at least 32 bytes, never a default in production."""
     global _dev_secret_warned
     load_env_files()    # 加载环境变量
     secret = os.environ.get(JWT_SECRET_ENV, "").strip()  # 获取 JWT 签名密钥，去掉首尾空格，如果不存在则返回空字符串
     if secret:
-        if len(secret) < 32 and environment() == "prod":
-            raise RuntimeError(f"{JWT_SECRET_ENV} 至少需要 32 个字符")
+        if is_production():
+            if len(secret) < 32:
+                raise RuntimeError(f"{JWT_SECRET_ENV} 至少需要 32 个字符")
+            if _is_placeholder(secret):
+                raise RuntimeError(
+                    f"{JWT_SECRET_ENV} 仍是占位值，请用 "
+                    'python -c "import secrets;print(secrets.token_urlsafe(48))" 生成真实密钥'
+                )
         return secret
-    if environment() == "prod":
+    if is_production():
         raise RuntimeError(
             f"生产环境必须设置 {JWT_SECRET_ENV}；"
             '可用 python -c "import secrets;print(secrets.token_urlsafe(48))" 生成'
@@ -128,3 +168,33 @@ def cookie_domain() -> str | None:
     """Optional ``Domain`` attribute for the auth cookies."""
     load_env_files()
     return os.environ.get(COOKIE_DOMAIN_ENV, "").strip() or None
+
+
+def production_warnings() -> list[str]:
+    """生产环境里容易配错、但不必立刻崩掉的项；启动时打到 stderr，便于 journalctl 里看到。"""
+    if not is_production():
+        return []
+    warnings: list[str] = []
+    if data_source() == "json":
+        warnings.append("固定使用 JSON 数据源（CS_LEGENDS_DATA_SOURCE=json），页面不会反映数据库内容")
+
+    url = db_url()
+    if not url:
+        warnings.append("未配置 CS_LEGENDS_DB_URL，将回退内置 JSON；重启后数据可能与库不一致")
+    else:
+        if not url.startswith("mysql"):
+            warnings.append("CS_LEGENDS_DB_URL 不是 MySQL 连接串（应以 mysql+pymysql:// 开头）")
+        user = db_user()
+        if user is None or user == "root":
+            warnings.append("生产环境不应使用 root 连接数据库，请改用只对 cs_legends 有读写权限的专用账号")
+
+    secret = os.environ.get(JWT_SECRET_ENV, "").strip()
+    if not secret:
+        warnings.append(f"未设置 {JWT_SECRET_ENV}，服务将拒绝启动")
+    elif _is_placeholder(secret):
+        warnings.append(f"{JWT_SECRET_ENV} 仍是占位值，服务将拒绝启动")
+
+    if not cookie_secure():
+        warnings.append("CS_LEGENDS_COOKIE_SECURE 不为 true，登录 Cookie 会在明文 HTTP 上传输")
+
+    return warnings

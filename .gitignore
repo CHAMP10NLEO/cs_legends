@@ -11,6 +11,9 @@ wheels/
 
 # Runtime data
 data/
+# 但这两处是项目必需的数据文件（唯一内容源与地图几何），必须入库
+!src/cs_player/data/
+!src/cs_player/static/data/
 *.db
 *.db-wal
 *.db-shm

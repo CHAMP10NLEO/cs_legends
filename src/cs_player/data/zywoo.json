@@ -1,0 +1,4214 @@
+{
+  "player": {
+    "id": "zywoo",
+    "nickname": "ZywOo",
+    "name": "Mathieu Herbaut",
+    "country": "France",
+    "country_cn": "法国",
+    "birth_date": "2000-11-09",
+    "role": "AWPer",
+    "team": "Team Vitality",
+    "joined_team": "2018-10-08",
+    "tagline": "The Chosen One",
+    "bio": "法国 AWPer，2018 年加入 Team Vitality。2019 年以新人之姿拿下 HLTV 年度第一，此后四度登顶年度榜单（2019、2020、2023、2025），三夺 Major 并三次当选 Major MVP。以极致稳定的狙击枪法与残局能力著称，是 CS:GO 向 CS2 过渡期最具统治力的选手之一。",
+    "accolades": [
+      "4× HLTV 年度第一（2019 / 2020 / 2023 / 2025）",
+      "3× Major 冠军 + 3× Major MVP（Paris 2023 / Austin 2025 / Budapest 2025）",
+      "2× ESL Grand Slam（Season 5 / Season VI）",
+      "34× HLTV MVP"
+    ],
+    "sources": [
+      "Liquipedia: ZywOo / ZywOo Results",
+      "HLTV: ZywOo profile, Top 20 players of 2025",
+      "ESL / BLAST / StarLadder 官方赛事稿"
+    ]
+  },
+  "stats": {
+    "major_titles": 3,
+    "major_mvps": 3,
+    "hltv_top1_years": [
+      2019,
+      2020,
+      2023,
+      2025
+    ],
+    "hltv_mvps": 34,
+    "grand_slams": 2,
+    "prize_money_usd": 2348734
+  },
+  "events": [
+    {
+      "id": "birth",
+      "date": "2000-11-09",
+      "date_label": "2000.11.09",
+      "title": "出生于法国",
+      "result": "起点",
+      "city": "法国",
+      "country": "法国",
+      "venue": "",
+      "lat": null,
+      "lng": null,
+      "opponent": null,
+      "score": null,
+      "tags": [
+        "milestone"
+      ],
+      "summary": "马蒂厄·埃尔博（Mathieu Herbaut）出生。少年时期在 CS:GO 的天梯与 FACEIT 平台崭露头角，ID「ZywOo」逐渐被欧洲高分玩家记住。",
+      "source": "HLTV profile"
+    },
+    {
+      "id": "join-vitality",
+      "date": "2018-10-08",
+      "date_label": "2018.10.08",
+      "title": "加入 Team Vitality",
+      "result": "启程",
+      "city": "巴黎",
+      "country": "法国",
+      "venue": "Team Vitality",
+      "lat": null,
+      "lng": null,
+      "opponent": null,
+      "score": null,
+      "tags": [
+        "milestone"
+      ],
+      "summary": "18 岁的 ZywOo 被 Team Vitality 招入，与 apEX、RpK 等法国老将组成新阵容，正式开启顶级职业赛场生涯。",
+      "source": "Liquipedia"
+    },
+    {
+      "id": "iem-katowice-2019",
+      "date": "2019-03-03",
+      "date_label": "2019.03",
+      "title": "IEM Katowice 2019",
+      "result": "9–11 名",
+      "city": "卡托维兹",
+      "country": "波兰",
+      "venue": "ESL Arena",
+      "lat": 50.2649,
+      "lng": 19.0238,
+      "opponent": "Ninjas in Pyjamas",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于ESL Arena举行的 IEM Katowice 2019 获得9–11 名，本届 9 场比赛 5 胜 4 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "TYLOO",
+          "score": "8-16",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Grayhound",
+          "score": "19-17",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Vega Squadron",
+          "score": "16-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "ViCi",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "BIG",
+          "score": "16-11",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "22-25",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Cloud9",
+          "score": "16-14",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Renegades",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "starseries-i-league-season-7",
+      "date": "2019-04-07",
+      "date_label": "2019.04",
+      "title": "StarSeries i-League Season 7",
+      "result": "5–8 名",
+      "city": "上海",
+      "country": "中华人民共和国",
+      "venue": "Baoshan Sports Center",
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "opponent": "NRG",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于Baoshan Sports Center举行的 StarSeries i-League Season 7 获得5–8 名，本届 5 场比赛 3 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "StarLadder",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "BIG",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "ENCE",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "fnatic",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Spirit",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "NRG",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "cs-summit-4",
+      "date": "2019-05-26",
+      "date_label": "2019.05",
+      "title": "cs_summit 4",
+      "result": "冠军",
+      "city": "洛杉矶",
+      "country": "美国",
+      "venue": "Summit House",
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "opponent": "Team Liquid",
+      "score": "2-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "决赛 2-0 横扫当时世界第一的 Liquid，拿下生涯首个国际 LAN 冠军，ZywOo 当选 MVP。",
+      "source": "Liquipedia / HLTV",
+      "organizer": "Beyond the Summit",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "Ghost Gaming",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "NRG Esports",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Team Liquid",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "ENCE",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "Team Liquid",
+          "score": "2-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "dreamhack-masters-dallas-2019",
+      "date": "2019-06-02",
+      "date_label": "2019.06",
+      "title": "DreamHack Masters Dallas 2019",
+      "result": "5–6 名",
+      "city": "达拉斯",
+      "country": "美国",
+      "venue": "Kay Bailey Hutchison Convention Center",
+      "lat": 32.7767,
+      "lng": -96.797,
+      "opponent": "FURIA",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于Kay Bailey Hutchison Convention Center举行的 DreamHack Masters Dallas 2019 获得5–6 名，本届 5 场比赛 3 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "DreamHack",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "North",
+          "score": "14-16",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Lucid Dream",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "North",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "ecs-s7",
+      "date": "2019-06-09",
+      "date_label": "2019.06",
+      "title": "ECS Season 7 Finals",
+      "result": "冠军",
+      "city": "伦敦",
+      "country": "英国",
+      "venue": "SSE Arena, Wembley",
+      "lat": 51.556,
+      "lng": -0.2795,
+      "opponent": "FURIA",
+      "score": "2-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "在温布利 SSE Arena 决赛 2-0 复仇 FURIA，背靠背夺冠，ZywOo 连续第二届赛事当选 MVP。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "FACEIT",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "Complexity",
+          "score": "16-9",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "North",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Complexity",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "NRG Esports",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "FURIA",
+          "score": "2-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "esl-one-cologne-2019",
+      "date": "2019-07-07",
+      "date_label": "2019.07",
+      "title": "ESL One Cologne 2019",
+      "result": "亚军",
+      "city": "科隆",
+      "country": "德国",
+      "venue": "Lanxess-Arena",
+      "lat": 50.9375,
+      "lng": 6.9603,
+      "opponent": "Liquid",
+      "score": "1-3",
+      "tags": [
+        "mvp"
+      ],
+      "summary": "于Lanxess-Arena举行的 ESL One Cologne 2019 获得亚军，本届 7 场比赛 5 胜 2 负。ZywOo 当选 MVP。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "10-16",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "ENCE",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "fnatic",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "NRG",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "1-3",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-chicago-2019",
+      "date": "2019-07-21",
+      "date_label": "2019.07",
+      "title": "IEM Chicago 2019",
+      "result": "3–4 名",
+      "city": "芝加哥",
+      "country": "美国",
+      "venue": "United Center",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "opponent": "Liquid",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于United Center举行的 IEM Chicago 2019 获得3–4 名，本届 4 场比赛 2 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Renegades",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "berlin-major-2019",
+      "date": "2019-09-05",
+      "date_label": "2019.09",
+      "title": "StarLadder Berlin Major 2019",
+      "result": "5–8 名",
+      "city": "柏林",
+      "country": "德国",
+      "venue": "Mercedes-Benz Arena",
+      "lat": 52.5075,
+      "lng": 13.4435,
+      "opponent": "AVANGAR",
+      "score": "1-2",
+      "tags": [
+        "major",
+        "notable"
+      ],
+      "summary": "生涯首次 Major 淘汰赛，四分之一决赛 1-2 遭 AVANGAR 爆冷，但 ZywOo 已证明自己能站上 Major 舞台。",
+      "source": "HLTV",
+      "organizer": "StarLadder",
+      "matches": [
+        {
+          "stage": "瑞士轮",
+          "opponent": "North",
+          "score": "16-9",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "FaZe Clan",
+          "score": "16-7",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "ENCE",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "AVANGAR",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "dreamhack-masters-malm-2019",
+      "date": "2019-10-06",
+      "date_label": "2019.10",
+      "title": "DreamHack Masters Malmö 2019",
+      "result": "亚军",
+      "city": "马尔默",
+      "country": "瑞典",
+      "venue": "Malmö Arena",
+      "lat": 55.605,
+      "lng": 13.0038,
+      "opponent": "fnatic",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Malmö Arena举行的 DreamHack Masters Malmö 2019 获得亚军，本届 6 场比赛 4 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "DreamHack",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "TYLOO",
+          "score": "16-7",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "ENCE",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "fnatic",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "starseries-i-league-season-8",
+      "date": "2019-10-27",
+      "date_label": "2019.10",
+      "title": "StarSeries i-League Season 8",
+      "result": "7–8 名",
+      "city": "贝莱克",
+      "country": "土耳其",
+      "venue": "",
+      "lat": 36.834,
+      "lng": 31.055,
+      "opponent": "FURIA",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于Belek举行的 StarSeries i-League Season 8 获得7–8 名，本届 5 场比赛 2 胜 3 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "StarLadder",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Invictus",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "North",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Renegades",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "fnatic",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-beijing-2019",
+      "date": "2019-11-10",
+      "date_label": "2019.11",
+      "title": "IEM Beijing 2019",
+      "result": "3–4 名",
+      "city": "北京·海淀",
+      "country": "中华人民共和国",
+      "venue": "Beijing University Students' Stadium",
+      "lat": 39.959,
+      "lng": 116.298,
+      "opponent": "100 Thieves",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Beijing University Students' Stadium举行的 IEM Beijing 2019 获得3–4 名，本届 3 场比赛 2 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "TYLOO",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "100 Thieves",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "epicenter-2019",
+      "date": "2019-12-22",
+      "date_label": "2019.12",
+      "title": "EPICENTER 2019",
+      "result": "冠军",
+      "city": "莫斯科",
+      "country": "俄罗斯",
+      "venue": "Crocus Expo",
+      "lat": 55.826,
+      "lng": 37.389,
+      "opponent": "mousesports",
+      "score": "2-1",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "年末莫斯科封王，决赛三图击退 mousesports；随后首次当选 HLTV 年度第一。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "Epic Esports Events",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "EHOME",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Natus Vincere",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Heroic",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "mousesports",
+          "score": "2-1",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "iem-katowice-2020",
+      "date": "2020-03-01",
+      "date_label": "2020.03",
+      "title": "IEM Katowice 2020",
+      "result": "9–12 名",
+      "city": "卡托维兹",
+      "country": "波兰",
+      "venue": "Spodek",
+      "lat": 50.2649,
+      "lng": 19.0238,
+      "opponent": "FaZe",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Spodek举行的 IEM Katowice 2020 获得9–12 名，本届 3 场比赛 1 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-beijing-2020",
+      "date": "2020-11-22",
+      "date_label": "2020.11",
+      "title": "IEM Beijing-Haidian 2020 Europe",
+      "result": "冠军",
+      "city": "线上",
+      "country": "欧洲赛区",
+      "venue": "Online",
+      "lat": null,
+      "lng": null,
+      "opponent": "Natus Vincere",
+      "score": "3-2",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "疫情下的线上赛，Vitality 在 BO5 决赛让二追三逆转 NAVI，拿下 2020 年首冠。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "Team Spirit",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "FaZe Clan",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "MAD Lions",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "Heroic",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Complexity",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "Natus Vincere",
+          "score": "3-2",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "blast-fall-2020",
+      "date": "2020-12-13",
+      "date_label": "2020.12",
+      "title": "BLAST Premier Fall 2020 Finals",
+      "result": "冠军",
+      "city": "线上",
+      "country": "欧洲赛区",
+      "venue": "Online",
+      "lat": null,
+      "lng": null,
+      "opponent": "Astralis",
+      "score": "2-1",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "决赛 2-1 击败 Astralis，完成 2020 年背靠背夺冠；全年六座 MVP，蝉联 HLTV 年度第一。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "四分之一决赛",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Natus Vincere",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "胜者组决赛",
+          "opponent": "BIG",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "Astralis",
+          "score": "2-1",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "iem-cologne-2021",
+      "date": "2021-07-18",
+      "date_label": "2021.07",
+      "title": "IEM Cologne 2021",
+      "result": "9–12 名",
+      "city": "科隆",
+      "country": "德国",
+      "venue": "Hyatt Regency Cologne",
+      "lat": 50.9375,
+      "lng": 6.9603,
+      "opponent": "FaZe",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于Hyatt Regency Cologne举行的 IEM Cologne 2021 获得9–12 名，本届 5 场比赛 3 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Renegades",
+          "score": "16-6",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Spirit",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "stockholm-major-2021",
+      "date": "2021-11-05",
+      "date_label": "2021.11",
+      "title": "PGL Major Stockholm 2021",
+      "result": "5–8 名",
+      "city": "斯德哥尔摩",
+      "country": "瑞典",
+      "venue": "Avicii Arena",
+      "lat": 59.2931,
+      "lng": 18.083,
+      "opponent": "Natus Vincere",
+      "score": "0-2",
+      "tags": [
+        "major",
+        "notable"
+      ],
+      "summary": "疫情后首个有观众的 Major，四分之一决赛 0-2 不敌最终冠军 NAVI，止步八强。",
+      "source": "HLTV / NAVI",
+      "organizer": "PGL",
+      "matches": [
+        {
+          "stage": "瑞士轮",
+          "opponent": "Virtus.pro",
+          "score": "14-16",
+          "result": "负"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "Heroic",
+          "score": "12-16",
+          "result": "负"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "Evil Geniuses",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "Astralis",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "Entropiq",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "Natus Vincere",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-premier-fall-final-2021",
+      "date": "2021-11-28",
+      "date_label": "2021.11",
+      "title": "BLAST Premier Fall Final 2021",
+      "result": "亚军",
+      "city": "哥本哈根",
+      "country": "丹麦",
+      "venue": "Royal Arena",
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "opponent": "Natus Vincere",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Royal Arena举行的 BLAST Premier Fall Final 2021 获得亚军，本届 5 场比赛 3 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-winter-2021",
+      "date": "2021-12-12",
+      "date_label": "2021.12",
+      "title": "IEM Winter 2021",
+      "result": "冠军",
+      "city": "斯德哥尔摩",
+      "country": "瑞典",
+      "venue": "Hovet",
+      "lat": 59.294,
+      "lng": 18.085,
+      "opponent": "Ninjas in Pyjamas",
+      "score": "3-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "BO5 决赛 3-0 横扫 NIP，以一座 LAN 冠军收官 2021；ZywOo 当选 MVP。",
+      "source": "ESL / HLTV",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "MOUZ",
+          "score": "19-16",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "G2 Esports",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "Gambit Esports",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Virtus.pro",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "blast-premier-world-final-2021",
+      "date": "2021-12-19",
+      "date_label": "2021.12",
+      "title": "BLAST Premier World Final 2021",
+      "result": "季军",
+      "city": "哥本哈根",
+      "country": "丹麦",
+      "venue": "BLAST Studio",
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "opponent": "Natus Vincere",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于BLAST Studio举行的 BLAST Premier World Final 2021 获得季军，本届 4 场比赛 2 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Gambit",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-katowice-2022",
+      "date": "2022-02-27",
+      "date_label": "2022.02",
+      "title": "IEM Katowice 2022",
+      "result": "9–12 名",
+      "city": "卡托维兹",
+      "country": "波兰",
+      "venue": "Spodek Arena",
+      "lat": 50.2649,
+      "lng": 19.0238,
+      "opponent": "Gambit",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于Spodek Arena举行的 IEM Katowice 2022 获得9–12 名，本届 3 场比赛 1 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Gambit",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "esl-pro-league-season-15",
+      "date": "2022-04-10",
+      "date_label": "2022.04",
+      "title": "ESL Pro League Season 15",
+      "result": "13–16 名",
+      "city": "杜塞尔多夫",
+      "country": "德国",
+      "venue": "Merkur Spiel-Arena",
+      "lat": 51.2277,
+      "lng": 6.7735,
+      "opponent": "Outsiders",
+      "score": "2-0",
+      "tags": [],
+      "summary": "于Merkur Spiel-Arena举行的 ESL Pro League Season 15 获得13–16 名，本届 5 场比赛 2 胜 3 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Sprout",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "ENCE",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Outsiders",
+          "score": "2-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "pgl-major-antwerp-2022",
+      "date": "2022-05-22",
+      "date_label": "2022.05",
+      "title": "PGL Major Antwerp 2022",
+      "result": "9–11 名",
+      "city": "安特卫普",
+      "country": "比利时",
+      "venue": "Antwerps Sportpaleis",
+      "lat": 51.2194,
+      "lng": 4.4025,
+      "opponent": "HEROIC",
+      "score": "1-2",
+      "tags": [
+        "major"
+      ],
+      "summary": "于Antwerps Sportpaleis举行的 PGL Major Antwerp 2022 获得9–11 名，本届 8 场比赛 5 胜 3 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "PGL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Complexity",
+          "score": "16-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "16-8",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FORZE",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "4-16",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Outsiders",
+          "score": "8-16",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "BIG",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-dallas-2022",
+      "date": "2022-06-05",
+      "date_label": "2022.06",
+      "title": "IEM Dallas 2022",
+      "result": "7–8 名",
+      "city": "达拉斯",
+      "country": "美国",
+      "venue": "Kay Bailey Hutchison Convention Center",
+      "lat": 32.7767,
+      "lng": -96.797,
+      "opponent": "G2",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于Kay Bailey Hutchison Convention Center举行的 IEM Dallas 2022 获得7–8 名，本届 4 场比赛 2 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "16-12",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-premier-spring-final-2022",
+      "date": "2022-06-19",
+      "date_label": "2022.06",
+      "title": "BLAST Premier Spring Final 2022",
+      "result": "亚军",
+      "city": "里斯本",
+      "country": "葡萄牙",
+      "venue": "Altice Arena",
+      "lat": 38.7223,
+      "lng": -9.1393,
+      "opponent": "Natus Vincere",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于Altice Arena举行的 BLAST Premier Spring Final 2022 获得亚军，本届 5 场比赛 3 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "paiN",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "ENCE",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-cologne-2022",
+      "date": "2022-07-17",
+      "date_label": "2022.07",
+      "title": "IEM Cologne 2022",
+      "result": "9–12 名",
+      "city": "科隆",
+      "country": "德国",
+      "venue": "LANXESS arena",
+      "lat": 50.9375,
+      "lng": 6.9603,
+      "opponent": "MOUZ",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于LANXESS arena举行的 IEM Cologne 2022 获得9–12 名，本届 6 场比赛 3 胜 3 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "TYLOO",
+          "score": "16-9",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Movistar Riders",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Sprout",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "ENCE",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Movistar Riders",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "epl-s16",
+      "date": "2022-10-02",
+      "date_label": "2022.10",
+      "title": "ESL Pro League Season 16",
+      "result": "冠军",
+      "city": "马耳他",
+      "country": "马耳他",
+      "venue": "Malta Fairs & Conventions Centre",
+      "lat": 35.8989,
+      "lng": 14.5146,
+      "opponent": "Team Liquid",
+      "score": "3-2",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "在马耳他打满五图 3-2 击败 Liquid，拿下 EPL S16 冠军；ZywOo 当选 MVP。",
+      "source": "ESL / HLTV",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "Endpoint",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Team Spirit",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "fnatic",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Natus Vincere",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "Outsiders",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "G2",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "Team Liquid",
+          "score": "3-2",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "rio-major-2022",
+      "date": "2022-11-13",
+      "date_label": "2022.11",
+      "title": "IEM Rio Major 2022",
+      "result": "12–14 名",
+      "city": "里约热内卢",
+      "country": "巴西",
+      "venue": "Riocentro",
+      "lat": -22.979,
+      "lng": -43.411,
+      "opponent": null,
+      "score": null,
+      "tags": [
+        "major",
+        "notable"
+      ],
+      "summary": "国际阵容磨合期的低谷，Vitality 在传奇组止步，ZywOo 首次无缘 Major 淘汰赛。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "挑战者组瑞士轮",
+          "opponent": "Imperial",
+          "score": "16-9",
+          "result": "胜"
+        },
+        {
+          "stage": "挑战者组瑞士轮",
+          "opponent": "GamerLegion",
+          "score": "10-16",
+          "result": "负"
+        },
+        {
+          "stage": "挑战者组瑞士轮",
+          "opponent": "Outsiders",
+          "score": "12-16",
+          "result": "负"
+        },
+        {
+          "stage": "挑战者组瑞士轮",
+          "opponent": "Grayhound",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "挑战者组瑞士轮",
+          "opponent": "OG",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "传奇组瑞士轮",
+          "opponent": "Natus Vincere",
+          "score": "21-25",
+          "result": "负"
+        },
+        {
+          "stage": "传奇组瑞士轮",
+          "opponent": "FaZe",
+          "score": "16-6",
+          "result": "胜"
+        },
+        {
+          "stage": "传奇组瑞士轮",
+          "opponent": "MOUZ",
+          "score": "17-19",
+          "result": "负"
+        },
+        {
+          "stage": "传奇组瑞士轮",
+          "opponent": "ENCE",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-premier-world-final-2022",
+      "date": "2022-12-18",
+      "date_label": "2022.12",
+      "title": "BLAST Premier World Final 2022",
+      "result": "5–6 名",
+      "city": "阿布扎比",
+      "country": "阿拉伯联合酋长国",
+      "venue": "Etihad Arena",
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "opponent": "G2",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Etihad Arena举行的 BLAST Premier World Final 2022 获得5–6 名，本届 3 场比赛 1 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "OG",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-katowice-2023",
+      "date": "2023-02-12",
+      "date_label": "2023.02",
+      "title": "IEM Katowice 2023",
+      "result": "5–6 名",
+      "city": "卡托维兹",
+      "country": "波兰",
+      "venue": "Spodek Arena",
+      "lat": 50.2649,
+      "lng": 19.0238,
+      "opponent": "Liquid",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Spodek Arena举行的 IEM Katowice 2023 获得5–6 名，本届 4 场比赛 2 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "fnatic",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "esl-pro-league-season-17",
+      "date": "2023-03-26",
+      "date_label": "2023.03",
+      "title": "ESL Pro League Season 17",
+      "result": "5–8 名",
+      "city": "圣朱利安斯",
+      "country": "马耳他",
+      "venue": "InterContinental Malta",
+      "lat": 35.918,
+      "lng": 14.489,
+      "opponent": "ENCE",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于InterContinental Malta举行的 ESL Pro League Season 17 获得5–8 名，本届 4 场比赛 3 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Grayhound",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "OG",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "ENCE",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-rio-2023",
+      "date": "2023-04-23",
+      "date_label": "2023.04",
+      "title": "IEM Rio 2023",
+      "result": "冠军",
+      "city": "里约热内卢",
+      "country": "巴西",
+      "venue": "Riocentro",
+      "lat": -22.979,
+      "lng": -43.411,
+      "opponent": "Heroic",
+      "score": "2-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "决赛 2-0 击败 Heroic，拿下 2023 年首冠，也为巴黎 Major 埋下信心。",
+      "source": "ESL / HLTV",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "OG",
+          "score": "17-19",
+          "result": "负"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "MIBR",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "FaZe",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "OG",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "BIG",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Cloud9",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "HEROIC",
+          "score": "2-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "paris-major-2023",
+      "date": "2023-05-21",
+      "date_label": "2023.05",
+      "title": "BLAST.tv Paris Major 2023",
+      "result": "冠军 · Major MVP",
+      "city": "巴黎",
+      "country": "法国",
+      "venue": "Accor Arena",
+      "lat": 48.8384,
+      "lng": 2.3786,
+      "opponent": "GamerLegion",
+      "score": "2-0",
+      "tags": [
+        "major",
+        "champion",
+        "mvp"
+      ],
+      "summary": "在主场巴黎 2-0 击败 GamerLegion，捧起生涯第一座 Major，并当选 Major MVP。这是 CS:GO 时代最后一届 Major。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "传奇组瑞士轮",
+          "opponent": "G2",
+          "score": "16-13",
+          "result": "胜"
+        },
+        {
+          "stage": "传奇组瑞士轮",
+          "opponent": "ENCE",
+          "score": "16-13",
+          "result": "胜"
+        },
+        {
+          "stage": "传奇组瑞士轮",
+          "opponent": "Monte",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "Into the Breach",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Apeks",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "GamerLegion",
+          "score": "2-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "blast-premier-spring-final-2023",
+      "date": "2023-06-11",
+      "date_label": "2023.06",
+      "title": "BLAST Premier Spring Final 2023",
+      "result": "亚军",
+      "city": "华盛顿",
+      "country": "美国",
+      "venue": "Entertainment & Sports Arena",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "opponent": "HEROIC",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Entertainment & Sports Arena举行的 BLAST Premier Spring Final 2023 获得亚军，本届 5 场比赛 3 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Imperial",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Cloud9",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-cologne-2023",
+      "date": "2023-08-06",
+      "date_label": "2023.08",
+      "title": "IEM Cologne 2023",
+      "result": "3–4 名",
+      "city": "科隆",
+      "country": "德国",
+      "venue": "LANXESS arena",
+      "lat": 50.9375,
+      "lng": 6.9603,
+      "opponent": "ENCE",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于LANXESS arena举行的 IEM Cologne 2023 获得3–4 名，本届 5 场比赛 3 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "OG",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Cloud9",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "ENCE",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "gamers8-2023",
+      "date": "2023-08-20",
+      "date_label": "2023.08",
+      "title": "Gamers8 2023",
+      "result": "冠军",
+      "city": "利雅得",
+      "country": "沙特阿拉伯",
+      "venue": "Boulevard Riyadh City",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "opponent": "ENCE",
+      "score": "2-1",
+      "tags": [
+        "champion"
+      ],
+      "summary": "在利雅得 2-1 逆转 ENCE，拿下 40 万美元冠军奖金，2023 年第三座大赛奖杯。",
+      "source": "HLTV",
+      "organizer": "Gamers8 (Saudi Esports Federation)",
+      "matches": [
+        {
+          "stage": "八分之一决赛",
+          "opponent": "MIBR",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "Natus Vincere",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "G2",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "ENCE",
+          "score": "2-1",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "esl-pro-league-season-18",
+      "date": "2023-10-01",
+      "date_label": "2023.10",
+      "title": "ESL Pro League Season 18",
+      "result": "5–8 名",
+      "city": "圣朱利安斯",
+      "country": "马耳他",
+      "venue": "InterContinental Malta",
+      "lat": 35.918,
+      "lng": 14.489,
+      "opponent": "Monte",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于InterContinental Malta举行的 ESL Pro League Season 18 获得5–8 名，本届 4 场比赛 3 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "ORKS",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Ninjas in Pyjamas",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Movistar Riders",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Monte",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-sydney-2023",
+      "date": "2023-10-22",
+      "date_label": "2023.10",
+      "title": "IEM Sydney 2023",
+      "result": "13–16 名",
+      "city": "悉尼",
+      "country": "澳大利亚",
+      "venue": "Aware Super Theatre",
+      "lat": -33.8688,
+      "lng": 151.2093,
+      "opponent": "FaZe",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Aware Super Theatre举行的 IEM Sydney 2023 获得13–16 名，本届 2 场比赛 0 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "BETBOOM",
+          "score": "14-16",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-premier-fall-final-2023",
+      "date": "2023-11-26",
+      "date_label": "2023.11",
+      "title": "BLAST Premier Fall Final 2023",
+      "result": "冠军",
+      "city": "哥本哈根",
+      "country": "丹麦",
+      "venue": "Royal Arena",
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "opponent": "FaZe",
+      "score": "2-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "于Royal Arena举行的 BLAST Premier Fall Final 2023 夺冠，本届 4 场比赛 4 胜 0 负。ZywOo 当选 MVP。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Complexity",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Cloud9",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "blast-world-final-2023",
+      "date": "2023-12-17",
+      "date_label": "2023.12",
+      "title": "BLAST Premier World Final 2023",
+      "result": "冠军",
+      "city": "阿布扎比",
+      "country": "阿拉伯联合酋长国",
+      "venue": "Etihad Arena",
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "opponent": "FaZe Clan",
+      "score": "2-0",
+      "tags": [
+        "champion"
+      ],
+      "summary": "年终总决赛 2-0 击败 FaZe，以冠军收官 2023；ZywOo 第三次当选 HLTV 年度第一。",
+      "source": "HLTV / BLAST",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "Natus Vincere",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Cloud9",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Natus Vincere",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "FaZe",
+          "score": "2-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "iem-katowice-2024",
+      "date": "2024-02-11",
+      "date_label": "2024.02",
+      "title": "IEM Katowice 2024",
+      "result": "13–16 名",
+      "city": "卡托维兹",
+      "country": "波兰",
+      "venue": "Spodek Arena",
+      "lat": 50.2649,
+      "lng": 19.0238,
+      "opponent": "HEROIC",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Spodek Arena举行的 IEM Katowice 2024 获得13–16 名，本届 2 场比赛 0 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "ENCE",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "copenhagen-major-2024",
+      "date": "2024-03-31",
+      "date_label": "2024.03",
+      "title": "PGL Major Copenhagen 2024",
+      "result": "3–4 名",
+      "city": "哥本哈根",
+      "country": "丹麦",
+      "venue": "Royal Arena",
+      "lat": 55.6254,
+      "lng": 12.573,
+      "opponent": "FaZe Clan",
+      "score": "1-2",
+      "tags": [
+        "major",
+        "notable"
+      ],
+      "summary": "CS2 时代首届 Major，半决赛 1-2 被 FaZe 逆转，止步四强；NAVI 最终夺冠。",
+      "source": "HLTV / PGL",
+      "organizer": "PGL",
+      "matches": [
+        {
+          "stage": "瑞士轮",
+          "opponent": "Eternal Fire",
+          "score": "10-13",
+          "result": "负"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "The MongolZ",
+          "score": "13-9",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "Imperial",
+          "score": "13-9",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "Complexity",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "Cloud9",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "FaZe",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "esl-pro-league-season-19",
+      "date": "2024-05-12",
+      "date_label": "2024.05",
+      "title": "ESL Pro League Season 19",
+      "result": "亚军",
+      "city": "圣朱利安斯",
+      "country": "马耳他",
+      "venue": "InterContinental Malta",
+      "lat": 35.918,
+      "lng": 14.489,
+      "opponent": "MOUZ",
+      "score": "0-3",
+      "tags": [],
+      "summary": "于InterContinental Malta举行的 ESL Pro League Season 19 获得亚军，本届 6 场比赛 5 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Sharks",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "BETBOOM",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "0-3",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-dallas-2024",
+      "date": "2024-06-02",
+      "date_label": "2024.06",
+      "title": "IEM Dallas 2024",
+      "result": "亚军",
+      "city": "达拉斯",
+      "country": "美国",
+      "venue": "Kay Bailey Hutchison Convention Center",
+      "lat": 32.7767,
+      "lng": -96.797,
+      "opponent": "G2",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Kay Bailey Hutchison Convention Center举行的 IEM Dallas 2024 获得亚军，本届 6 场比赛 4 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Monte",
+          "score": "16-12",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "9z",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Spirit",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-premier-spring-final-2024",
+      "date": "2024-06-16",
+      "date_label": "2024.06",
+      "title": "BLAST Premier Spring Final 2024",
+      "result": "3–4 名",
+      "city": "伦敦",
+      "country": "英国",
+      "venue": "Wembley Arena",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "opponent": "Spirit",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Wembley Arena举行的 BLAST Premier Spring Final 2024 获得3–4 名，本届 4 场比赛 2 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Virtus.pro",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Spirit",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "esports-world-cup-2024",
+      "date": "2024-07-21",
+      "date_label": "2024.07",
+      "title": "Esports World Cup 2024",
+      "result": "5–8 名",
+      "city": "利雅得",
+      "country": "沙特阿拉伯",
+      "venue": "Boulevard Riyadh City, 5v5 Arena",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "opponent": "Virtus.pro",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Boulevard Riyadh City, 5v5 Arena举行的 Esports World Cup 2024 获得5–8 名，本届 2 场比赛 1 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "Esports World Cup Foundation",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "M80",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Virtus.pro",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-cologne-2024",
+      "date": "2024-08-18",
+      "date_label": "2024.08",
+      "title": "IEM Cologne 2024",
+      "result": "冠军 · MVP",
+      "city": "科隆",
+      "country": "德国",
+      "venue": "LANXESS Arena",
+      "lat": 50.9384,
+      "lng": 6.983,
+      "opponent": "Natus Vincere",
+      "score": "3-1",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "在 CS 圣地 LANXESS Arena 3-1 击败 NAVI，拿下 2024 年唯一大赛冠军，ZywOo 当选 MVP。",
+      "source": "ESL / HLTV",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "FURIA",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "FaZe",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "SAW",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "NAVI",
+          "score": "3-1",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "esl-pro-league-season-20",
+      "date": "2024-09-22",
+      "date_label": "2024.09",
+      "title": "ESL Pro League Season 20",
+      "result": "5–8 名",
+      "city": "圣朱利安斯",
+      "country": "马耳他",
+      "venue": "InterContinental Malta",
+      "lat": 35.918,
+      "lng": 14.489,
+      "opponent": "Eternal Fire",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于InterContinental Malta举行的 ESL Pro League Season 20 获得5–8 名，本届 4 场比赛 3 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "ATOX",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Eternal Fire",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-premier-fall-final-2024",
+      "date": "2024-09-29",
+      "date_label": "2024.09",
+      "title": "BLAST Premier Fall Final 2024",
+      "result": "3–4 名",
+      "city": "哥本哈根",
+      "country": "丹麦",
+      "venue": "Forum Copenhagen",
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "opponent": "G2",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Forum Copenhagen举行的 BLAST Premier Fall Final 2024 获得3–4 名，本届 3 场比赛 2 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "iem-rio-2024",
+      "date": "2024-10-13",
+      "date_label": "2024.10",
+      "title": "IEM Rio 2024",
+      "result": "5–6 名",
+      "city": "里约热内卢",
+      "country": "巴西",
+      "venue": "Farmasi Arena",
+      "lat": -22.9068,
+      "lng": -43.1729,
+      "opponent": "MOUZ",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Farmasi Arena举行的 IEM Rio 2024 获得5–6 名，本届 4 场比赛 2 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "9z",
+          "score": "13-3",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "HEROIC",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-premier-world-final-2024",
+      "date": "2024-11-03",
+      "date_label": "2024.11",
+      "title": "BLAST Premier World Final 2024",
+      "result": "3–4 名",
+      "city": "圣淘沙",
+      "country": "新加坡",
+      "venue": "Resorts World Convention Centre",
+      "lat": 1.2494,
+      "lng": 103.8303,
+      "opponent": "G2",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Resorts World Convention Centre举行的 BLAST Premier World Final 2024 获得3–4 名，本届 4 场比赛 2 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Spirit",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "perfect-world-shanghai-major-2024",
+      "date": "2024-12-15",
+      "date_label": "2024.12",
+      "title": "Perfect World Shanghai Major 2024",
+      "result": "5–8 名",
+      "city": "上海",
+      "country": "中华人民共和国",
+      "venue": "",
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "opponent": "FaZe",
+      "score": "1-2",
+      "tags": [
+        "major"
+      ],
+      "summary": "于Shanghai举行的 Perfect World Shanghai Major 2024 获得5–8 名，本届 4 场比赛 3 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "Perfect World",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "GamerLegion",
+          "score": "13-7",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "16-13",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MIBR",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-bounty-2025-season-1-finals",
+      "date": "2025-01-26",
+      "date_label": "2025.01",
+      "title": "BLAST Bounty 2025 Season 1 Finals",
+      "result": "5–8 名",
+      "city": "哥本哈根",
+      "country": "丹麦",
+      "venue": "BLAST Studios",
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "opponent": "Eternal Fire",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于BLAST Studios举行的 BLAST Bounty 2025 Season 1 Finals 获得5–8 名，本届 1 场比赛 0 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Eternal Fire",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "katowice-2025",
+      "date": "2025-02-09",
+      "date_label": "2025.02",
+      "title": "IEM Katowice 2025",
+      "result": "冠军 · MVP",
+      "city": "卡托维兹",
+      "country": "波兰",
+      "venue": "Spodek Arena",
+      "lat": 50.2664,
+      "lng": 19.0234,
+      "opponent": "Team Spirit",
+      "score": "3-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "决赛 3-0 横扫 Spirit，开启 Vitality 2025 年的统治赛季，也拉开跨赛季 37 场 LAN 系列赛连胜的序幕。",
+      "source": "ESL / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "FaZe",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Virtus.pro",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "The MongolZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "Team Spirit",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "epl-s21",
+      "date": "2025-03-16",
+      "date_label": "2025.03",
+      "title": "ESL Pro League Season 21",
+      "result": "冠军 · MVP",
+      "city": "斯德哥尔摩",
+      "country": "瑞典",
+      "venue": "ESL Studio",
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "opponent": "MOUZ",
+      "score": "3-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "决赛 3-0 击败 MOUZ，背靠背拿下 EPL 冠军，ZywOo 继续收割 MVP。",
+      "source": "ESL / HLTV",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "MIBR",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "3DMAX",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "Team Liquid",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "The MongolZ",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "MOUZ",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "blast-lisbon-2025",
+      "date": "2025-03-30",
+      "date_label": "2025.03",
+      "title": "BLAST Open Lisbon 2025",
+      "result": "冠军 · MVP",
+      "city": "里斯本",
+      "country": "葡萄牙",
+      "venue": "MEO Arena",
+      "lat": 38.7684,
+      "lng": -9.094,
+      "opponent": "MOUZ",
+      "score": "3-2",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "在里斯本 MEO Arena 打满五图 3-2 再胜 MOUZ，完成 3 月三连冠。",
+      "source": "BLAST / HLTV",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "Astralis",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Virtus.pro",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Team Spirit",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "MOUZ",
+          "score": "3-2",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "iem-melbourne-2025",
+      "date": "2025-04-27",
+      "date_label": "2025.04",
+      "title": "IEM Melbourne 2025",
+      "result": "冠军 · MVP",
+      "city": "墨尔本",
+      "country": "澳大利亚",
+      "venue": "Rod Laver Arena",
+      "lat": -37.8216,
+      "lng": 144.9784,
+      "opponent": "Falcons",
+      "score": "3-2",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "飞越半个地球，在墨尔本五图鏖战击败 Falcons，帮助 Vitality 完成 ESL Grand Slam Season 5。",
+      "source": "ESL / HLTV",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "FlyQuest",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Team Liquid",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Team Falcons",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "The MongolZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "Team Falcons",
+          "score": "3-2",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "blast-rivals-2025-season-1",
+      "date": "2025-05-04",
+      "date_label": "2025.05",
+      "title": "BLAST Rivals 2025 Season 1",
+      "result": "冠军",
+      "city": "哥本哈根",
+      "country": "丹麦",
+      "venue": "BLAST Studios",
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "opponent": "Falcons",
+      "score": "3-2",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "于BLAST Studios举行的 BLAST Rivals 2025 Season 1 夺冠，本届 4 场比赛 4 胜 0 负。ZywOo 当选 MVP。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Wildcard",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Spirit",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Falcons",
+          "score": "3-2",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "iem-dallas-2025",
+      "date": "2025-05-25",
+      "date_label": "2025.05",
+      "title": "IEM Dallas 2025",
+      "result": "冠军",
+      "city": "达拉斯",
+      "country": "美国",
+      "venue": "Kay Bailey Hutchison Convention Center",
+      "lat": 32.7767,
+      "lng": -96.797,
+      "opponent": "MOUZ",
+      "score": "3-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "于Kay Bailey Hutchison Convention Center举行的 IEM Dallas 2025 夺冠，本届 5 场比赛 5 胜 0 负。ZywOo 当选 MVP。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Legacy",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "GamerLegion",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Falcons",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "austin-major-2025",
+      "date": "2025-06-22",
+      "date_label": "2025.06",
+      "title": "BLAST.tv Austin Major 2025",
+      "result": "冠军 · Major MVP",
+      "city": "奥斯汀",
+      "country": "美国",
+      "venue": "Moody Center",
+      "lat": 30.2811,
+      "lng": -97.7317,
+      "opponent": "The MongolZ",
+      "score": "2-1",
+      "tags": [
+        "major",
+        "champion",
+        "mvp"
+      ],
+      "summary": "决赛让一追二 2-1 击败 The MongolZ，捧起生涯第二座 Major，并第二次当选 Major MVP。",
+      "source": "BLAST / HLTV",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "瑞士轮",
+          "opponent": "Legacy",
+          "score": "3-13",
+          "result": "负"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "Nemiga",
+          "score": "13-6",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "3DMAX",
+          "score": "13-2",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "Virtus.pro",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "NAVI",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "MOUZ",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "The MongolZ",
+          "score": "2-1",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "iem-cologne-2025",
+      "date": "2025-08-03",
+      "date_label": "2025.08",
+      "title": "IEM Cologne 2025",
+      "result": "3–4 名",
+      "city": "科隆",
+      "country": "德国",
+      "venue": "LANXESS arena",
+      "lat": 50.9375,
+      "lng": 6.9603,
+      "opponent": "MOUZ",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于LANXESS arena举行的 IEM Cologne 2025 获得3–4 名，本届 4 场比赛 3 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-bounty-2025-season-2-finals",
+      "date": "2025-08-17",
+      "date_label": "2025.08",
+      "title": "BLAST Bounty 2025 Season 2 Finals",
+      "result": "3–4 名",
+      "city": "阿塔德",
+      "country": "马耳他",
+      "venue": "BLAST Arena Studios",
+      "lat": 35.889,
+      "lng": 14.442,
+      "opponent": "The MongolZ",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于BLAST Arena Studios举行的 BLAST Bounty 2025 Season 2 Finals 获得3–4 名，本届 2 场比赛 1 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "esports-world-cup-2025",
+      "date": "2025-08-24",
+      "date_label": "2025.08",
+      "title": "Esports World Cup 2025",
+      "result": "第 4 名",
+      "city": "利雅得",
+      "country": "沙特阿拉伯",
+      "venue": "Boulevard Riyadh City",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "opponent": "Falcons",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Boulevard Riyadh City举行的 Esports World Cup 2025 获得第 4 名，本届 4 场比赛 2 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "Esports World Cup Foundation",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Liquid",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "TYLOO",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Falcons",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-open-london-2025-finals",
+      "date": "2025-09-07",
+      "date_label": "2025.09",
+      "title": "BLAST Open London 2025 Finals",
+      "result": "亚军",
+      "city": "伦敦",
+      "country": "英国",
+      "venue": "OVO Arena Wembley",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "opponent": "G2",
+      "score": "2-3",
+      "tags": [],
+      "summary": "于OVO Arena Wembley举行的 BLAST Open London 2025 Finals 获得亚军，本届 5 场比赛 4 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "M80",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "GamerLegion",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-3",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "esl-pro-league-season-22",
+      "date": "2025-10-12",
+      "date_label": "2025.10",
+      "title": "ESL Pro League Season 22",
+      "result": "冠军",
+      "city": "斯德哥尔摩",
+      "country": "瑞典",
+      "venue": "ESL Studio",
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "opponent": "Falcons",
+      "score": "3-0",
+      "tags": [
+        "champion"
+      ],
+      "summary": "于ESL Studio举行的 ESL Pro League Season 22 夺冠，本届 7 场比赛 6 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Gentle Mates",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "GamerLegion",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "HOTU",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Falcons",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "iem-chengdu-2025",
+      "date": "2025-11-09",
+      "date_label": "2025.11",
+      "title": "IEM Chengdu 2025",
+      "result": "亚军",
+      "city": "成都",
+      "country": "中华人民共和国",
+      "venue": "Chengdu Financial City Performing Arts Center",
+      "lat": 30.5728,
+      "lng": 104.0668,
+      "opponent": "FURIA",
+      "score": "0-3",
+      "tags": [],
+      "summary": "于Chengdu Financial City Performing Arts Center举行的 IEM Chengdu 2025 获得亚军，本届 7 场比赛 5 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Virtus.pro",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Lynn Vision",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Astralis",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "0-3",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-rivals-2025-season-2",
+      "date": "2025-11-16",
+      "date_label": "2025.11",
+      "title": "BLAST Rivals 2025 Season 2",
+      "result": "3–4 名",
+      "city": "赤鱲角",
+      "country": "中华人民共和国",
+      "venue": "AsiaWorld-Arena",
+      "lat": 22.3082,
+      "lng": 113.9185,
+      "opponent": "Falcons",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于AsiaWorld-Arena举行的 BLAST Rivals 2025 Season 2 获得3–4 名，本届 4 场比赛 2 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "TYLOO",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Spirit",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Falcons",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "budapest-major-2025",
+      "date": "2025-12-14",
+      "date_label": "2025.12",
+      "title": "StarLadder Budapest Major 2025",
+      "result": "冠军 · Major MVP",
+      "city": "布达佩斯",
+      "country": "匈牙利",
+      "venue": "MVM Dome",
+      "lat": 47.4784,
+      "lng": 19.0989,
+      "opponent": "FaZe Clan",
+      "score": "3-1",
+      "tags": [
+        "major",
+        "champion",
+        "mvp"
+      ],
+      "summary": "决赛 3-1 击败 FaZe，完成 Major 两连冠并拿下第三座 Major；成为史上首位三夺 Major MVP 的选手，年底第四度当选 HLTV 年度第一。",
+      "source": "StarLadder / HLTV",
+      "organizer": "StarLadder",
+      "matches": [
+        {
+          "stage": "瑞士轮",
+          "opponent": "FaZe",
+          "score": "7-13",
+          "result": "负"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "B8",
+          "score": "13-2",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "NAVI",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "The MongolZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Team Spirit",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "FaZe",
+          "score": "3-1",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "blast-bounty-2026-season-1-finals",
+      "date": "2026-01-25",
+      "date_label": "2026.01",
+      "title": "BLAST Bounty 2026 Season 1 Finals",
+      "result": "3–4 名",
+      "city": "阿塔德",
+      "country": "马耳他",
+      "venue": "BLAST Arena Studios",
+      "lat": 35.889,
+      "lng": 14.442,
+      "opponent": "Falcons",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于BLAST Arena Studios举行的 BLAST Bounty 2026 Season 1 Finals 获得3–4 名，本届 2 场比赛 1 胜 1 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "GamerLegion",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Falcons",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "krakow-2026",
+      "date": "2026-02-08",
+      "date_label": "2026.02",
+      "title": "IEM Kraków 2026",
+      "result": "冠军 · MVP",
+      "city": "克拉科夫",
+      "country": "波兰",
+      "venue": "Tauron Arena",
+      "lat": 50.0677,
+      "lng": 19.991,
+      "opponent": "FURIA",
+      "score": "3-1",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "决赛 3-1 击败 FURIA，ZywOo 打出 1.59 rating 的生涯大赛代表作，Vitality 继续刷新大赛奖杯纪录。",
+      "source": "ESL / HLTV",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "BC.Game",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "3DMAX",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Aurora",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "FURIA",
+          "score": "3-1",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "pgl-cluj-napoca-2026",
+      "date": "2026-02-22",
+      "date_label": "2026.02",
+      "title": "PGL Cluj-Napoca 2026",
+      "result": "冠军",
+      "city": "克卢日-纳波卡",
+      "country": "罗马尼亚",
+      "venue": "BT Arena",
+      "lat": 46.7712,
+      "lng": 23.6236,
+      "opponent": "PARIVISION",
+      "score": "3-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "于BT Arena举行的 PGL Cluj-Napoca 2026 夺冠，本届 6 场比赛 6 胜 0 负。ZywOo 当选 MVP。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "PGL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Aurora",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "PARIVISION",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "blast-open-rotterdam-2026",
+      "date": "2026-03-29",
+      "date_label": "2026.03",
+      "title": "BLAST Open Rotterdam 2026",
+      "result": "冠军",
+      "city": "鹿特丹",
+      "country": "荷兰",
+      "venue": "",
+      "lat": 51.9244,
+      "lng": 4.4777,
+      "opponent": "Natus Vincere",
+      "score": "3-0",
+      "tags": [
+        "champion"
+      ],
+      "summary": "于Rotterdam举行的 BLAST Open Rotterdam 2026 夺冠，本届 5 场比赛 5 胜 0 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "9z",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "PARIVISION",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Aurora",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "iem-rio-2026",
+      "date": "2026-04-19",
+      "date_label": "2026.04",
+      "title": "IEM Rio 2026",
+      "result": "冠军",
+      "city": "里约热内卢",
+      "country": "巴西",
+      "venue": "Farmasi Arena",
+      "lat": -22.9068,
+      "lng": -43.1729,
+      "opponent": "Spirit",
+      "score": "3-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "于Farmasi Arena举行的 IEM Rio 2026 夺冠，本届 6 场比赛 5 胜 1 负。ZywOo 当选 MVP。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "RED Canids",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Falcons",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Spirit",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "blast-rivals-2026-season-1",
+      "date": "2026-05-03",
+      "date_label": "2026.05",
+      "title": "BLAST Rivals 2026 Season 1",
+      "result": "冠军",
+      "city": "沃思堡",
+      "country": "美国",
+      "venue": "Dickies Arena",
+      "lat": 32.7555,
+      "lng": -97.3308,
+      "opponent": "Natus Vincere",
+      "score": "3-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "于Dickies Arena举行的 BLAST Rivals 2026 Season 1 夺冠，本届 4 场比赛 4 胜 0 负。ZywOo 当选 MVP。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "FUT",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "G2",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "GamerLegion",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "iem-atlanta-2026",
+      "date": "2026-05-17",
+      "date_label": "2026.05",
+      "title": "IEM Atlanta 2026",
+      "result": "5–6 名",
+      "city": "亚特兰大",
+      "country": "美国",
+      "venue": "Georgia World Congress Center",
+      "lat": 33.749,
+      "lng": -84.388,
+      "opponent": "Natus Vincere",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Georgia World Congress Center举行的 IEM Atlanta 2026 获得5–6 名，本届 5 场比赛 3 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "BC.Game",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "BETBOOM",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "B8",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "cologne-major-2026",
+      "date": "2026-06-21",
+      "date_label": "2026.06",
+      "title": "IEM Cologne Major 2026",
+      "result": "5–8 名",
+      "city": "科隆",
+      "country": "德国",
+      "venue": "LANXESS Arena",
+      "lat": 50.9384,
+      "lng": 6.983,
+      "opponent": "Falcons",
+      "score": "1-2",
+      "tags": [
+        "major",
+        "notable"
+      ],
+      "summary": "卫冕冠军在四分之一决赛 1-2 被 Falcons 淘汰；Falcons 最终夺冠，完成新老交替。",
+      "source": "HLTV / counter-strike.net",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "瑞士轮",
+          "opponent": "FUT Esports",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "9z",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "MOUZ",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "瑞士轮",
+          "opponent": "BetBoom",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "Team Falcons",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "esports-world-cup-2026",
+      "date": "2026-08-23",
+      "date_label": "2026.08",
+      "title": "Esports World Cup 2026",
+      "result": "5–8 名",
+      "city": "巴黎",
+      "country": "法国",
+      "venue": "",
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "opponent": "Spirit",
+      "score": "1-2",
+      "tags": [],
+      "summary": "于Paris举行的 Esports World Cup 2026 获得5–8 名，本届 5 场比赛 3 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "Esports World Cup Foundation",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "100 Thieves",
+          "score": "13-4",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "B8",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Lynn Vision",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FaZe",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Spirit",
+          "score": "1-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-open-porto-2026",
+      "date": "2026-09-06",
+      "date_label": "2026.09",
+      "title": "BLAST Open Porto 2026",
+      "result": "3–4 名",
+      "city": "波尔图",
+      "country": "葡萄牙",
+      "venue": "",
+      "lat": 41.1579,
+      "lng": -8.6291,
+      "opponent": "MOUZ",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于Porto举行的 BLAST Open Porto 2026 获得3–4 名，本届 6 场比赛 4 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Inner Circle",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "9z",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Legacy",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FUT",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "starladder-starseries-fall-2026",
+      "date": "2026-09-20",
+      "date_label": "2026.09",
+      "title": "StarLadder StarSeries Fall 2026",
+      "result": "冠军",
+      "city": "巴塞罗那",
+      "country": "西班牙",
+      "venue": "",
+      "lat": 41.3874,
+      "lng": 2.1686,
+      "opponent": "Aurora",
+      "score": "3-1",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "于Barcelona举行的 StarLadder StarSeries Fall 2026 夺冠，本届 5 场比赛 4 胜 1 负。ZywOo 当选 MVP。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "StarLadder",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "magic",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Aurora",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Aurora",
+          "score": "3-1",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "epl-s24",
+      "date": "2026-10-11",
+      "date_label": "2026.10",
+      "title": "ESL Pro League Season 24",
+      "result": "冠军 · MVP",
+      "city": "卡托维兹",
+      "country": "波兰",
+      "venue": "Spodek Arena",
+      "lat": 50.2664,
+      "lng": 19.0234,
+      "opponent": "MOUZ",
+      "score": "3-0",
+      "tags": [
+        "champion",
+        "mvp"
+      ],
+      "summary": "EPL 重返 Spodek，决赛 3-0 轻取 MOUZ；ZywOo 收获职业生涯第 34 枚 MVP 奖牌。",
+      "source": "ESL / HLTV",
+      "organizer": "ESL",
+      "matches": [
+        {
+          "stage": "小组赛",
+          "opponent": "1win",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "NAVI",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "小组赛",
+          "opponent": "Team Falcons",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "四分之一决赛",
+          "opponent": "PARIVISION",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "半决赛",
+          "opponent": "Aurora",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "决赛",
+          "opponent": "MOUZ",
+          "score": "3-0",
+          "result": "胜"
+        }
+      ]
+    },
+    {
+      "id": "pgl-masters-bucharest-2026",
+      "date": "2026-10-31",
+      "date_label": "2026.10",
+      "title": "PGL Masters Bucharest 2026",
+      "result": "第 4 名",
+      "city": "布加勒斯特",
+      "country": "罗马尼亚",
+      "venue": "PGL Studio",
+      "lat": 44.4268,
+      "lng": 26.1025,
+      "opponent": "MOUZ",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于PGL Studio举行的 PGL Masters Bucharest 2026 获得第 4 名，本届 7 场比赛 4 胜 3 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "PGL",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "9z",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "The MongolZ",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FUT",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Natus Vincere",
+          "score": "2-1",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "Nemiga",
+          "score": "0-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    },
+    {
+      "id": "blast-rivals-2026-season-2",
+      "date": "2026-11-15",
+      "date_label": "2026.11",
+      "title": "BLAST Rivals 2026 Season 2",
+      "result": "5–6 名",
+      "city": "香港赤鱲角",
+      "country": "中华人民共和国",
+      "venue": "AsiaWorld-Expo",
+      "lat": 22.3082,
+      "lng": 113.9185,
+      "opponent": "MOUZ",
+      "score": "0-2",
+      "tags": [],
+      "summary": "于AsiaWorld-Expo举行的 BLAST Rivals 2026 Season 2 获得5–6 名，本届 3 场比赛 1 胜 2 负。",
+      "source": "HLTV / Liquipedia",
+      "organizer": "BLAST",
+      "matches": [
+        {
+          "stage": "",
+          "opponent": "Falcons",
+          "score": "2-0",
+          "result": "胜"
+        },
+        {
+          "stage": "",
+          "opponent": "FURIA",
+          "score": "1-2",
+          "result": "负"
+        },
+        {
+          "stage": "",
+          "opponent": "MOUZ",
+          "score": "0-2",
+          "result": "负"
+        }
+      ]
+    }
+  ]
+}

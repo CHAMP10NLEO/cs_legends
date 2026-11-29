@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import sys
 from pathlib import Path
 
 from fastapi import FastAPI, Request
@@ -9,7 +10,7 @@ from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import auth, content, security
+from . import auth, config, content, security
 from .security import CSRF_COOKIE, get_current_user_optional, new_csrf_token
 
 BASE_DIR = Path(__file__).resolve().parent  # 项目父目录，即`src/cs_player`
@@ -18,6 +19,9 @@ templates = Jinja2Templates(directory=str(BASE_DIR / "templates"))  # 模板目�
 app = FastAPI(title="CS Legends")  # 创建FastAPI实例
 app.mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="static")  # 挂载静态文件目录，如CSS、JS、图片等
 app.include_router(auth.router)  # 登录 / 注册 / 账号接口
+
+for _warning in config.production_warnings():  # 生产配置自检：只告警，不阻断启动
+    print(f"[config] WARNING: {_warning}", file=sys.stderr)
 
 
 @app.middleware("http")  # 中间件

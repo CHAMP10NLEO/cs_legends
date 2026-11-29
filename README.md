@@ -55,6 +55,40 @@ uv run cs-player
 
 打开 http://127.0.0.1:8000
 
+## 生产环境配置（部署用）
+
+本地 `.env` 与线上 `.env` 是两份文件，别互相复制覆盖。线上那份用模板生成随机密钥：
+
+```bash
+python scripts/gen_prod_env.py --domain example.com
+```
+
+产物（都在 `deploy/` 下，被 `.gitignore` 的 `.env.*` 规则忽略）：
+
+- `deploy/.env.production`：随机 48 字节 JWT 密钥 + 随机数据库密码，`CS_LEGENDS_ENV=prod`
+- `deploy/.env.production.mysql.sql`：建库 + 专用账号（只授 `SELECT/INSERT/UPDATE/DELETE`）
+
+`CS_LEGENDS_ENV=prod` 时 `src/cs_player/config.py` 会额外做四件事：
+
+1. `CS_LEGENDS_JWT_SECRET` 缺失、短于 32 字符、或仍是 `change-me` 之类占位值 → **拒绝启动**；
+2. 认证 Cookie 默认 `Secure`；
+3. 启动时把「用了 root / 没配连接串 / 固定 JSON 源 / Cookie 不安全」打到 stderr，`journalctl -u cs-legends` 里能看到；
+4. 数据源行为不变：MySQL 优先，失败 30 秒后重试，JSON 兜底。
+
+上线后确认没有告警：
+
+```bash
+journalctl -u cs-legends -n 50 | grep config
+```
+
+反代之后 uvicorn 必须信任代理头，否则 303 跳转会退化成 `http://`：
+
+```bash
+uvicorn cs_player.app:app --host 127.0.0.1 --port 8000 \
+  --proxy-headers --forwarded-allow-ips=127.0.0.1
+```
+
+
 ## 数据源：MySQL 为准，JSON 兜底
 
 `src/cs_player/config.py` 决定读哪里，规则很直接：
@@ -144,8 +178,9 @@ uv run python scripts/check_auth.py
 
 ```
 docs/                     PRD、接口契约、设计规范、状态、建表 SQL
-scripts/                  生成 seed.sql、双源一致性校验、账号链路自检
-.env.example              连接串与 JWT 密钥模板（复制为 .env）
+scripts/                  生成 seed.sql、双源一致性校验、账号链路自检、生成生产 env
+deploy/                   生产环境变量模板（真实 .env 由 scripts/gen_prod_env.py 生成）
+.env.example              本地开发用模板（复制为 .env）
 src/cs_player/
   app.py                  FastAPI 路由、中间件、页面
   auth.py                 登录 / 注册 / 令牌 / 账号路由
