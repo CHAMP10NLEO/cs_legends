@@ -1,9 +1,11 @@
 # 项目状态
 
-更新：2026-11-25
+更新：2026-12-01
 
 ## 本轮结论
 
+- 2026-12-01 **已上线**：<https://cslegends.asia>（另 `www.cslegends.asia`）。海外服务器 `38.55.131.66`（Ubuntu 24.04、2C2G），裸机部署：uv + 共享 venv + MySQL 8（仅监听 127.0.0.1）+ systemd `cs-legends` + Caddy（Let's Encrypt 自动证书、zstd/gzip、HTTP/2 与 h3）。发布走 `releases/<时间戳>` + `current` 软链，`deploy/deploy.sh` 一条命令完成解包/装依赖/切链/重启；每日 03:17 `mysqldump` 备份并保留 7 天，已完成一次恢复演练。线上自检：`/api/health` → `{"status":"ok","source":"db"}`、`/` 200、`/api/players/zywoo` 200（84 条 / 398 场）、注册→登录→`/api/me`→退出全链路通过（Cookie 带 Secure）。
+- 2026-12-01 上线收尾：新增自定义 404/500 页面（`templates/error.html` + `app.py` 异常处理器，`/api/*` 与 `/auth/*` 仍返回 JSON）、`/robots.txt`、`/sitemap.xml`、`favicon.svg`；页脚「赛果截至」由 2026-10-11 改为 2026-11-15；新增 `deploy/`（bootstrap/deploy/Caddyfile/systemd 单元）、`docs/DEPLOY.md`、`.gitattributes`（shell/sql 强制 LF）。
 - 2026-11-25 基础账号上线（**取代**上方 2026-11-21「v2 暂不做账号」的范围决策）：OAuth2 密码模式 + JWT。新增 `src/cs_player/security.py`（argon2id、HS256 access token、HttpOnly Cookie、CSRF）、`accounts.py`（注册/认证/刷新轮换与重放吊销/限流）、`auth.py`（`/login`、`/register`、`/account`、`POST /auth/login|register|token|refresh|logout`、`GET /api/me`）、`templates/_account.html` 与三个账号页、`docs/auth-schema.sql`（`app_user` / `refresh_token` / `login_attempt` 三表，`CREATE TABLE IF NOT EXISTS` 增量应用）；`app.py` 挂 router + 下发 CSRF Cookie，`base.html` / `index.html` 加账号入口，`style.css` 加账号样式。只做登录态，**不含**收藏/评论等业务，也不含邮箱验证与找回密码。
 - 2026-11-25 自检：`scripts/check_auth.py` 22 项全过（注册、重复注册 409、弱密码 422、argon2 哈希前缀、表单登录 + Cookie、`/api/me`、Bearer、`/auth/token`、refresh 轮换、旧 refresh 重放被拒并吊销整链、`/auth/logout`、未登录 `/account` 302、CSRF 403、5 次失败 429）；`scripts/check_parity.py` 仍 PARITY OK；8051 冒烟 `/` `/login` `/register` 200、`/account` 303、`/api/health` 200 `source=db`、`/api/me` 401、`/api/players/zywoo` 200。
 - 2026-11-25 顺手修复既有 bug：`src/cs_player/repository.py` 用 `session.exec()` 取 `AppearanceMatch` 在 SQLAlchemy 2.1 下返回 Row，导致 DB 模式首页 `KeyError: 'appearance_id'`（500）——改为 `session.scalars()`。
