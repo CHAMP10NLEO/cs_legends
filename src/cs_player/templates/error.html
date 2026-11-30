@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ title }} · CS Legends{% endblock %}
+{% block body_class %}body-auth{% endblock %}
+
+{% block content %}
+<section class="auth-card" aria-labelledby="error-title">
+  <p class="auth-card__eyebrow">Error {{ status_code }}</p>
+  <h1 id="error-title">{{ title }}</h1>
+  <p class="auth-card__lead">{{ message }}</p>
+
+  <div class="auth-actions">
+    <a class="auth-submit auth-submit--link" href="/">回到世界地图</a>
+  </div>
+</section>
+{% endblock %}

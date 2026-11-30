@@ -1,0 +1,21 @@
+# CS Legends —— Caddy 反向代理（自动 HTTPS）
+# 用法：cp 到 /etc/caddy/Caddyfile → systemctl enable --now caddy
+# 前提：DNS 的 A 记录已指向本机、防火墙放行 80/443
+
+cslegends.asia, www.cslegends.asia {
+	encode zstd gzip
+
+	# 全部交给 uvicorn。若以后想把静态文件交给 Caddy 直接发（省 CPU），
+	# 可改为：
+	#   handle_path /static/* {
+	#       root * /srv/cs_legends/current/src/cs_player/static
+	#       file_server
+	#   }
+	#   reverse_proxy 127.0.0.1:8000
+	reverse_proxy 127.0.0.1:8000
+
+	log {
+		output stdout
+		format console
+	}
+}

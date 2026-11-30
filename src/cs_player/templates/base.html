@@ -6,6 +6,7 @@
   <meta name="description" content="CS Legends：用世界地图回顾 CS 传奇选手的成长与荣誉。">
   <title>{% block title %}CS Legends{% endblock %}</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', path='images/favicon.svg') }}">
   <link rel="stylesheet" href="{{ url_for('static', path='css/style.css') }}">
   {% block head %}{% endblock %}
 </head>
@@ -38,7 +39,7 @@
     </div>
     <p class="footer-note">
       数据来源：Liquipedia、HLTV、ESL / BLAST / StarLadder 官方赛事稿。
-      赛果截至 2026-10-11。本站为非商业粉丝项目，选手与赛事版权归各自权利人所有。
+      赛果截至 2026-11-15。本站为非商业粉丝项目，选手与赛事版权归各自权利人所有。
     </p>
   </footer>
   {% endblock %}

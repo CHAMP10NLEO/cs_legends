@@ -1,0 +1,28 @@
+[Unit]
+Description=CS Legends (FastAPI + uvicorn)
+Documentation=file:///srv/cs_legends/current/docs/DEPLOY.md
+After=network-online.target mysql.service
+Wants=network-online.target mysql.service
+
+[Service]
+Type=simple
+User=cslegends
+Group=cslegends
+WorkingDirectory=/srv/cs_legends/current
+EnvironmentFile=/srv/cs_legends/shared/.env
+Environment=PYTHONPATH=/srv/cs_legends/current/src
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+# --proxy-headers 必须保留：否则 uvicorn 看到的是 http，
+# 登录后的 303 跳转会退化成 http://，浏览器会丢掉 Secure Cookie。
+ExecStart=/srv/cs_legends/venv/bin/python -m uvicorn cs_player.app:app --host 127.0.0.1 --port 8000 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=always
+RestartSec=2
+KillSignal=SIGTERM
+TimeoutStopSec=10
+
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

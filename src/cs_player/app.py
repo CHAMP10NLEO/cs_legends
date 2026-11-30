@@ -6,9 +6,11 @@ import sys
 from pathlib import Path
 
 from fastapi import FastAPI, Request
-from fastapi.responses import HTMLResponse, JSONResponse
+from fastapi.exception_handlers import http_exception_handler as default_http_exception_handler
+from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
+from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from . import auth, config, content, security
 from .security import CSRF_COOKIE, get_current_user_optional, new_csrf_token
@@ -82,6 +84,70 @@ def player_api() -> JSONResponse:   # 获取选手信息
             "stats": content.get_stats(),
             "events": content.public_events(content.get_events()),
         }
+    )
+
+
+@app.get("/robots.txt", response_class=PlainTextResponse, include_in_schema=False)
+def robots() -> str:
+    return (
+        "User-agent: *\n"
+        "Allow: /\n"
+        "Disallow: /account\n"
+        "Disallow: /api/\n"
+        "Disallow: /auth/\n"
+        "Sitemap: https://cslegends.asia/sitemap.xml\n"
+    )
+
+
+@app.get("/sitemap.xml", response_class=PlainTextResponse, include_in_schema=False)
+def sitemap() -> PlainTextResponse:
+    body = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        "  <url><loc>https://cslegends.asia/</loc><changefreq>weekly</changefreq></url>\n"
+        "  <url><loc>https://cslegends.asia/login</loc></url>\n"
+        "</urlset>\n"
+    )
+    return PlainTextResponse(body, media_type="application/xml")
+
+
+@app.exception_handler(StarletteHTTPException)
+async def not_found_handler(request: Request, exc: StarletteHTTPException):
+    """API 与认证接口保持 JSON，其余 404 走自定义页面。"""
+    path = request.url.path
+    if path.startswith(("/api/", "/auth/")) or path == "/api":
+        return await default_http_exception_handler(request, exc)
+    if exc.status_code == 404:
+        return templates.TemplateResponse(
+            request,
+            "error.html",
+            {
+                "request": request,
+                "status_code": 404,
+                "title": "页面不存在",
+                "message": "这个地址没有内容，链接可能已经过期，或者被删掉了。",
+            },
+            status_code=404,
+        )
+    return await default_http_exception_handler(request, exc)
+
+
+@app.exception_handler(Exception)
+async def server_error_handler(request: Request, exc: Exception):
+    """兜底 500：API 返回 JSON，页面渲染友好错误页。"""
+    print(f"[error] {request.method} {request.url.path}: {exc!r}", file=sys.stderr)
+    if request.url.path.startswith(("/api/", "/auth/")):
+        return JSONResponse({"detail": "服务器内部错误"}, status_code=500)
+    return templates.TemplateResponse(
+        request,
+        "error.html",
+        {
+            "request": request,
+            "status_code": 500,
+            "title": "服务出了点问题",
+            "message": "这次请求没能完成，稍后刷新再试。如果一直这样，说明我在修。",
+        },
+        status_code=500,
     )
 
 
